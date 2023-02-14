@@ -1,1 +1,1 @@
-Welcome to the front-end wiki!
+암것도 하기 싫지만 하루에 하나씩 Front-end Roadmap 읽어보기.
